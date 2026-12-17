@@ -1,0 +1,81 @@
+.badge-portada {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.14);
+  color: #f3d299;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+}
+
+.card-contacto {
+  background-color: #f6f1e7;
+  border: 1px solid #e6dec8;
+  border-radius: 16px !important;
+}
+
+.titulo-contacto {
+  color: #212529;
+  font-size: 1.75rem;
+}
+
+.etiqueta-contacto {
+  font-weight: 700;
+  color: #212529;
+  font-size: 0.875rem;
+  margin-bottom: 0.4rem;
+}
+
+.input-contacto {
+  background-color: #ffffff;
+  border: 1px solid #dcd5c7;
+  border-radius: 0.6rem;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.95rem;
+  color: #212529;
+}
+
+.input-contacto::placeholder {
+  color: #8c857b;
+  font-style: normal;
+}
+
+.input-contacto:focus {
+  background-color: #ffffff;
+  border-color: #9a5b25;
+  box-shadow: 0 0 0 0.2rem rgba(154, 91, 37, 0.15);
+}
+
+.btn-enviar {
+  background-color: #9a5b25;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.6rem 1.75rem;
+  border-radius: 50rem;
+  border: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-enviar:hover,
+.btn-enviar:focus {
+  background-color: #7d481b;
+  color: #ffffff;
+}
+
+.tarjeta-visita {
+  background-color: #24170e;
+  border-radius: 16px !important;
+}
+
+.bloque-arena {
+  background-color: #dfd0b8;
+  border: 1px solid #d4c3a8;
+  border-radius: 16px !important;
+  overflow: hidden;
+}
+.card-faq {
+  background-color: #ffffff;
+  border-radius: 16px !important;
+}

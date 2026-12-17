@@ -1,0 +1,35 @@
+.badge-etapa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.85rem;
+  height: 1.85rem;
+  border-radius: 50%;
+  background-color: var(--cafe-oscuro);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.badge-oscuro {
+  display: inline-block;
+  background-color: rgba(199, 139, 54, 0.18);
+  color: var(--dorado-principal);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+}
+
+.panel-parametros {
+  background-color: var(--cafe-medio);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-certificacion {
+  border: 1px solid var(--borde-suave);
+  border-radius: 0.85rem;
+  background-color: #ffffff;
+}

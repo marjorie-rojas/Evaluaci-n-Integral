@@ -1,0 +1,46 @@
+.badge-portada {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.14);
+  color: #f3d299;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+}
+
+.titulo-pildora {
+  background-color: var(--cafe-oscuro);
+  color: #ffffff;
+  font-size: 1rem;
+  padding: 0.55rem 1.25rem;
+  border-radius: 999px;
+}
+
+.card-producto {
+  border: 1px solid var(--borde-suave);
+  border-radius: 1rem;
+  overflow: hidden;
+  background-color: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(36, 23, 14, 0.08);
+}
+
+.producto-img {
+  height: 210px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.presentacion-texto {
+  color: var(--dorado-hover);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}

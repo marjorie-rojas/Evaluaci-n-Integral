@@ -1,0 +1,67 @@
+.badge-numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  background-color: var(--crema-badge);
+  color: var(--dorado-hover);
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 0.5rem;
+}
+
+.link-dorado {
+  color: var(--dorado-principal);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.link-dorado:hover {
+  color: var(--dorado-hover);
+  text-decoration: underline;
+}
+
+.check-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background-color: var(--dorado-principal);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.card-testimonio {
+  border: 1px solid var(--borde-suave);
+  border-radius: 1rem;
+  background-color: var(--crema-fondo);
+}
+
+#carouselExampleIndicators .carousel-control-prev-icon,
+#carouselExampleIndicators .carousel-control-next-icon {
+  filter: invert(1);
+}
+
+#carouselExampleIndicators .carousel-control-prev,
+#carouselExampleIndicators .carousel-control-next {
+  width: 48px;
+  opacity: 1;
+}
+
+#carouselExampleIndicators .carousel-control-prev {
+  left: 12px;
+}
+
+#carouselExampleIndicators .carousel-control-next {
+  right: 12px;
+}
+
+#carouselExampleIndicators .carousel-indicators [data-bs-target] {
+  background-color: #9a5b25;
+}
